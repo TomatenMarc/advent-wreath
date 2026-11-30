@@ -12,5 +12,13 @@ function updateWreath() {
     `${count} of the four candles are lit, according to the date in Germany.`;
 }
 
+document.querySelectorAll(".flame").forEach((flame) => {
+  flame.addEventListener("animationiteration", (event) => {
+    if (event.animationName === "flicker") {
+      flame.style.animationDuration = `${1.2 + Math.random() * 1.8}s`;
+    }
+  });
+});
+
 updateWreath();
 setInterval(updateWreath, 60_000);
