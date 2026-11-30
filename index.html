@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#122a24">
+    <meta name="description" content="A little Advent wreath, glowing with the season in Germany.">
+    <title>Advent Wreath</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <main>
+      <header class="masthead">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        <span>THE ADVENT WREATH</span>
+        <span class="masthead-note">A LITTLE SEASONAL RITUAL</span>
+      </header>
+
+      <section class="scene" aria-labelledby="heading">
+        <div class="intro">
+          <p class="eyebrow"><span></span> A MOMENT OF LIGHT</p>
+          <h1 id="heading">A little light<br>for <em>Advent.</em></h1>
+          <p class="description">A candle for each Sunday, a little more light each week. Wherever you are, take a moment to slow down.</p>
+          <div class="status" aria-live="polite">
+            <span class="status-icon" aria-hidden="true">✦</span>
+            <div>
+              <p class="status-label">THE SEASON IN GERMANY</p>
+              <p id="status-text">Finding today’s light…</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="wreath-area">
+          <div class="halo" aria-hidden="true"></div>
+          <svg class="wreath" viewBox="0 0 600 600" role="img" aria-labelledby="wreath-title wreath-description">
+            <title id="wreath-title">An Advent wreath with four candles</title>
+            <desc id="wreath-description">The candles light up as the Sundays of Advent arrive in Germany.</desc>
+            <defs>
+              <radialGradient id="foliage"><stop stop-color="#213d2e"/><stop offset="1" stop-color="#0b2119"/></radialGradient>
+              <linearGradient id="wax"><stop stop-color="#e4d7b8"/><stop offset=".45" stop-color="#fff5dc"/><stop offset="1" stop-color="#bdaa87"/></linearGradient>
+              <radialGradient id="glow"><stop stop-color="#ffd587" stop-opacity=".6"/><stop offset="1" stop-color="#ffc86a" stop-opacity="0"/></radialGradient>
+              <g id="sprig">
+                <path d="M0 0 Q28 -23 77 -29" fill="none" stroke="#799362" stroke-width="2"/>
+                <path d="M12 -8 Q11 -24 20 -29 Q21 -18 18 -11 M25 -14 Q25 -32 34 -35 Q35 -23 31 -16 M39 -20 Q42 -37 50 -38 Q50 -28 46 -22 M52 -24 Q59 -39 67 -37 Q64 -29 59 -25 M20 -12 Q28 -2 39 -5 Q34 -13 27 -15 M36 -19 Q44 -9 55 -13 Q50 -20 43 -22 M51 -24 Q59 -16 70 -20 Q65 -25 58 -26" fill="#728d5d"/>
+              </g>
+              <g id="berries"><circle cx="0" cy="0" r="5"/><circle cx="9" cy="-6" r="4"/><circle cx="10" cy="6" r="4"/></g>
+            </defs>
+            <circle cx="300" cy="300" r="230" fill="none" stroke="#0a1d17" stroke-width="104"/>
+            <circle cx="300" cy="300" r="230" fill="none" stroke="url(#foliage)" stroke-width="84"/>
+            <g class="branches">
+              <use href="#sprig" transform="translate(300 69) rotate(0) scale(1.25)"/><use href="#sprig" transform="translate(386 85) rotate(22) scale(1.2)"/><use href="#sprig" transform="translate(462 133) rotate(45) scale(1.25)"/><use href="#sprig" transform="translate(511 207) rotate(67) scale(1.2)"/><use href="#sprig" transform="translate(530 300) rotate(90) scale(1.25)"/><use href="#sprig" transform="translate(514 386) rotate(112) scale(1.2)"/><use href="#sprig" transform="translate(467 462) rotate(135) scale(1.25)"/><use href="#sprig" transform="translate(393 511) rotate(157) scale(1.2)"/><use href="#sprig" transform="translate(300 531) rotate(180) scale(1.25)"/><use href="#sprig" transform="translate(214 514) rotate(202) scale(1.2)"/><use href="#sprig" transform="translate(138 467) rotate(225) scale(1.25)"/><use href="#sprig" transform="translate(89 393) rotate(247) scale(1.2)"/><use href="#sprig" transform="translate(69 300) rotate(270) scale(1.25)"/><use href="#sprig" transform="translate(86 214) rotate(292) scale(1.2)"/><use href="#sprig" transform="translate(133 138) rotate(315) scale(1.25)"/><use href="#sprig" transform="translate(207 89) rotate(337) scale(1.2)"/>
+            </g>
+            <g fill="#a54d40">
+              <use href="#berries" x="257" y="71"/><use href="#berries" x="434" y="110"/><use href="#berries" x="523" y="248"/><use href="#berries" x="494" y="420"/><use href="#berries" x="347" y="527"/><use href="#berries" x="165" y="491"/><use href="#berries" x="73" y="346"/><use href="#berries" x="107" y="166"/>
+            </g>
+            <g class="candle" data-candle="1" transform="translate(196 221)">
+              <circle class="candle-glow" cx="0" cy="-56" r="78" fill="url(#glow)"/>
+              <ellipse cx="0" cy="113" rx="31" ry="9" fill="#071510" opacity=".6"/><rect x="-24" y="0" width="48" height="110" rx="4" fill="url(#wax)"/><ellipse cy="0" rx="24" ry="6" fill="#fff3d8"/><path d="M0 0v-11" stroke="#443a30" stroke-width="3"/><path class="flame" d="M0 -12 C-14 -23 -6 -37 0 -49 C5 -38 14 -25 0 -12Z" fill="#ffc76c"/>
+            </g>
+            <g class="candle" data-candle="2" transform="translate(265 191)">
+              <circle class="candle-glow" cx="0" cy="-56" r="78" fill="url(#glow)"/>
+              <ellipse cx="0" cy="143" rx="31" ry="9" fill="#071510" opacity=".6"/><rect x="-24" y="0" width="48" height="140" rx="4" fill="url(#wax)"/><ellipse cy="0" rx="24" ry="6" fill="#fff3d8"/><path d="M0 0v-11" stroke="#443a30" stroke-width="3"/><path class="flame" d="M0 -12 C-14 -23 -6 -37 0 -49 C5 -38 14 -25 0 -12Z" fill="#ffc76c"/>
+            </g>
+            <g class="candle" data-candle="3" transform="translate(335 191)">
+              <circle class="candle-glow" cx="0" cy="-56" r="78" fill="url(#glow)"/>
+              <ellipse cx="0" cy="143" rx="31" ry="9" fill="#071510" opacity=".6"/><rect x="-24" y="0" width="48" height="140" rx="4" fill="url(#wax)"/><ellipse cy="0" rx="24" ry="6" fill="#fff3d8"/><path d="M0 0v-11" stroke="#443a30" stroke-width="3"/><path class="flame" d="M0 -12 C-14 -23 -6 -37 0 -49 C5 -38 14 -25 0 -12Z" fill="#ffc76c"/>
+            </g>
+            <g class="candle" data-candle="4" transform="translate(404 221)">
+              <circle class="candle-glow" cx="0" cy="-56" r="78" fill="url(#glow)"/>
+              <ellipse cx="0" cy="113" rx="31" ry="9" fill="#071510" opacity=".6"/><rect x="-24" y="0" width="48" height="110" rx="4" fill="url(#wax)"/><ellipse cy="0" rx="24" ry="6" fill="#fff3d8"/><path d="M0 0v-11" stroke="#443a30" stroke-width="3"/><path class="flame" d="M0 -12 C-14 -23 -6 -37 0 -49 C5 -38 14 -25 0 -12Z" fill="#ffc76c"/>
+            </g>
+          </svg>
+          <p class="illustration-caption"><span>✦</span> A LIGHT FOR EVERY SUNDAY <span>✦</span></p>
+        </div>
+      </section>
+
+      <footer><span>MADE FOR THE QUIET MOMENTS</span><span>FOLLOWING GERMAN TIME · EUROPE/BERLIN</span></footer>
+    </main>
+  </body>
+</html>
